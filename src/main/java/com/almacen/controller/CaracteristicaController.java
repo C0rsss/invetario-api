@@ -14,8 +14,9 @@ import com.almacen.service.CaracteristicaService;
 
 import jakarta.validation.Valid;
 
+@CrossOrigin(origins = "http://localhost:3000")
 @RestController
-@RequestMapping("api/caracteristica")
+@RequestMapping("api/Caracteristica")
 public class CaracteristicaController {
 	
 	@Autowired
